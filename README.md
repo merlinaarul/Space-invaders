@@ -32,4 +32,6 @@ The source uses relative image paths under `../media/`, so the executable is int
 
 ### Notes
 
-This is an academic prototype, not a fully finished game. The score display and end-of-game handling are incomplete. A helper function for shield rendering contains inconsistent array indexing, and the source references `aliens_fond.png`, which is not included in the repository. These issues need to be resolved before a complete build and graphical test.
+This is an academic prototype, not a fully finished game. The score display and end-of-game handling are incomplete.
+
+The `libTableauNoir` graphics library was developed by one of our professors and is not included in this repository due to access restrictions.
